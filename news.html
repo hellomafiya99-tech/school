@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<h2>Latest News</h2>
+
+<div id="newsBox" class="grid"></div>
+
+<script>
+let news = JSON.parse(localStorage.getItem("news")) || [];
+
+news.forEach(n => {
+  document.getElementById("newsBox").innerHTML += 
+  `<div class="card">${n}</div>`;
+});
+</script>
+
+</body>
+</html>
